@@ -1,0 +1,19 @@
+{
+  "name": "cobb380/manga-cafe-pricing",
+  "description": "Manga cafe pricing calculator (CLI)",
+  "type": "project",
+  "require": {
+    "php": ">=8.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "require-dev": {
+  "phpunit/phpunit": "^12.3"
+},
+"scripts": {
+  "test": "phpunit"
+}
+}
